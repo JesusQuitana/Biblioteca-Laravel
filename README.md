@@ -23,6 +23,15 @@ El archivo fue creado usando el Framework de Laravel y el gestor de base de dato
    - Copia el archivo ".env.example" y renombralo como ".env".
    - Usar comando "php artisan key:generate" para generar clave de aplicación.
    - Una vez generada la clave y el archivo ".env" configuraremos los datos de la base de datos(DB_CONNECTION=mysql, DB_HOST="host_mysql", DB_PORT="puerto_mysql", DB_DATABASE=library_laravel, DB_USERNAME="usuario_base_datos", DB_PASSWORD="clave_base_datos"), las configuraciones iniciales son DB_CONNECTION=mysql y DB_DATABASE=library_laravel, las demas variables se tomaron por defecto sin embargo se debe asignar los valores que se tiene configurado en su maquina en su instalacion local.
+
+   ```env
+   DB_CONNECTION=mysql
+   DB_HOST="host_mysql"
+   DB_PORT="puerto_mysql"
+   DB_DATABASE=library_laravel
+   DB_USERNAME="usuario_base_datos"
+   DB_PASSWORD="clave_base_datos"
+   ```
 6. Ejecutar migraciones y seeders:
 
    ```bash
